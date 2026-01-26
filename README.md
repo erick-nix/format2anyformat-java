@@ -10,7 +10,7 @@ Make sure you have Maven installed on your system. If not, you can download and 
 
 Clone this repository to your local machine:
 ```
-git clone https://github.com/erick-jpeg/format2anyformat-java.git
+git clone https://github.com/erick-nix/format2anyformat-java.git
 ```
 
 ## Navigate to the project directory:
@@ -46,3 +46,4 @@ This project depends on the following libraries:
 * Apache POI: A Java library for working with Microsoft Office documents.
 
 Make sure these dependencies are resolved during the build process.
+
